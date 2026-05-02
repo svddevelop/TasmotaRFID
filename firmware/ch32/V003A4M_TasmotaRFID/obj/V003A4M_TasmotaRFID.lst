@@ -1,0 +1,1072 @@
+
+V003A4M_TasmotaRFID.elf:     file format elf32-littleriscv
+V003A4M_TasmotaRFID.elf
+architecture: riscv:rv32, flags 0x00000112:
+EXEC_P, HAS_SYMS, D_PAGED
+start address 0x00000000
+
+Program Header:
+    LOAD off    0x00001000 vaddr 0x00000000 paddr 0x00000000 align 2**12
+         filesz 0x00000934 memsz 0x00000934 flags r-x
+    LOAD off    0x00002000 vaddr 0x20000000 paddr 0x00000934 align 2**12
+         filesz 0x00000000 memsz 0x00000088 flags rw-
+
+Sections:
+Idx Name          Size      VMA       LMA       File off  Algn
+  0 .init         0000009c  00000000  00000000  00001000  2**2
+                  CONTENTS, ALLOC, LOAD, READONLY, CODE
+  1 .text         00000898  0000009c  0000009c  0000109c  2**2
+                  CONTENTS, ALLOC, LOAD, READONLY, CODE
+  2 .fini         00000000  00000934  00000934  00001934  2**0
+                  CONTENTS, ALLOC, LOAD, CODE
+  3 .dalign       00000000  20000000  20000000  00001934  2**0
+                  CONTENTS
+  4 .dlalign      00000000  00000934  00000934  00001934  2**0
+                  CONTENTS
+  5 .data         00000000  20000000  20000000  00001934  2**0
+                  CONTENTS, ALLOC, LOAD, DATA
+  6 .bss          00000088  20000000  00000934  00002000  2**2
+                  ALLOC
+  7 .debug_info   00004c6e  00000000  00000000  00001934  2**0
+                  CONTENTS, READONLY, DEBUGGING
+  8 .debug_abbrev 0000122f  00000000  00000000  000065a2  2**0
+                  CONTENTS, READONLY, DEBUGGING
+  9 .debug_loc    00001463  00000000  00000000  000077d1  2**0
+                  CONTENTS, READONLY, DEBUGGING
+ 10 .debug_aranges 00000308  00000000  00000000  00008c34  2**0
+                  CONTENTS, READONLY, DEBUGGING
+ 11 .debug_ranges 00000310  00000000  00000000  00008f3c  2**0
+                  CONTENTS, READONLY, DEBUGGING
+ 12 .debug_line   00004059  00000000  00000000  0000924c  2**0
+                  CONTENTS, READONLY, DEBUGGING
+ 13 .debug_str    00000f1d  00000000  00000000  0000d2a5  2**0
+                  CONTENTS, READONLY, DEBUGGING
+ 14 .comment      00000033  00000000  00000000  0000e1c2  2**0
+                  CONTENTS, READONLY
+ 15 .debug_frame  00000754  00000000  00000000  0000e1f8  2**2
+                  CONTENTS, READONLY, DEBUGGING
+SYMBOL TABLE:
+00000000 l    d  .init	00000000 .init
+0000009c l    d  .text	00000000 .text
+00000934 l    d  .fini	00000000 .fini
+20000000 l    d  .dalign	00000000 .dalign
+00000934 l    d  .dlalign	00000000 .dlalign
+20000000 l    d  .data	00000000 .data
+20000000 l    d  .bss	00000000 .bss
+00000000 l    d  .debug_info	00000000 .debug_info
+00000000 l    d  .debug_abbrev	00000000 .debug_abbrev
+00000000 l    d  .debug_loc	00000000 .debug_loc
+00000000 l    d  .debug_aranges	00000000 .debug_aranges
+00000000 l    d  .debug_ranges	00000000 .debug_ranges
+00000000 l    d  .debug_line	00000000 .debug_line
+00000000 l    d  .debug_str	00000000 .debug_str
+00000000 l    d  .comment	00000000 .comment
+00000000 l    d  .debug_frame	00000000 .debug_frame
+00000000 l    df *ABS*	00000000 system.c
+00000000 l    df *ABS*	00000000 uart.c
+00000000 l    df *ABS*	00000000 uart_irq.c
+00000000 l    df *ABS*	00000000 spi_soft.c
+00000000 l    df *ABS*	00000000 rc522.c
+00000000 l    df *ABS*	00000000 millis.c
+00000000 l    df *ABS*	00000000 print.c
+00000000 l    df *ABS*	00000000 ch32v003_pwr.c
+00000000 l    df *ABS*	00000000 main.c
+20000083 g     O .bss	00000001 rx_tail
+000000f8 g     F .text	00000018 UART_write
+000008a6 g     F .text	0000007a reset_handler
+000002d4 g     F .text	0000007a RC_MFRC522_Init
+20000800 g       .data	00000000 __global_pointer$
+000005aa g     F .text	00000020 printN
+00000866  w    F .text	00000002 TIM1_CC_IRQHandler
+00000658 g     F .text	00000014 UART_writeString
+00000866  w    F .text	00000002 HardFault_Handler
+00000466 g     F .text	00000030 MFRC522_Request
+00000578 g     F .text	00000032 SysTick_Handler
+00000866  w    F .text	00000002 PVD_IRQHandler
+00000866  w    F .text	00000002 NMI_Handler
+00000298 g     F .text	00000020 ClearBitMask
+20000000 g       .bss	00000000 _sbss
+20000084 g     O .bss	00000004 MIL_millis
+000000a6 g     F .text	0000000a .hidden __riscv_restore_2
+0000053c g     F .text	0000003c MFRC522_Read
+00000868 g     F .text	0000001c SYS_init
+00000000 g     F .init	00000004 jump_reset
+0000009c g       .init	00000000 _einit
+00000866  w    F .text	00000002 SPI1_IRQHandler
+0000009c g     F .text	0000000a .hidden __riscv_save_1
+000000a6 g     F .text	0000000a .hidden __riscv_restore_0
+00000866  w    F .text	00000002 AWU_IRQHandler
+00000866  w    F .text	00000002 EXTI7_0_IRQHandler
+000002c8 g     F .text	0000000c MFRC522_Reset
+00000866 g     F .text	00000002 default_handler
+00000866  w    F .text	00000002 DMA1_Channel4_IRQHandler
+00000866  w    F .text	00000002 ADC1_IRQHandler
+0000022c g     F .text	00000030 Write_MFRC522
+20000088 g       .bss	00000000 _ebss
+00000866  w    F .text	00000002 DMA1_Channel7_IRQHandler
+00000930 g     O .text	00000003 c_json_end
+20000000 g     O .bss	00000080 rx_buffer
+0000066c g     F .text	0000002e ESP_pin_init
+00000920 g     O .text	0000000e c_json_rfiduid
+000002b8 g     F .text	00000010 AntennaOn
+000001e8 g     F .text	0000003c SPI_transfer
+00000866  w    F .text	00000002 I2C1_EV_IRQHandler
+0000018e g     F .text	0000001a usart1_init_rx_interrupt
+00000866  w    F .text	00000002 DMA1_Channel6_IRQHandler
+00000884 g     F .text	0000000c CLK_init_HSI
+00000866  w    F .text	00000002 RCC_IRQHandler
+00000866  w    F .text	00000002 TIM1_TRG_COM_IRQHandler
+00000866  w    F .text	00000002 DMA1_Channel1_IRQHandler
+00000890 g     F .text	00000016 DLY_ticks
+000004de g     F .text	0000005e CalulateCRC
+20000000 g       .dalign	00000000 _data_vma
+000005e0 g     F .text	00000078 AWU_Init_Xsec
+0000069a g     F .text	00000066 RFID_pin_init
+00000700 g     F .text	00000026 compare_sNum
+00000726 g     F .text	00000140 main
+00000866  w    F .text	00000002 DMA1_Channel5_IRQHandler
+00000000 g       .init	00000000 _sinit
+00000866  w    F .text	00000002 DMA1_Channel3_IRQHandler
+20000082 g     O .bss	00000001 rx_line_idx
+00000866  w    F .text	00000002 TIM1_UP_IRQHandler
+00000866  w    F .text	00000002 WWDG_IRQHandler
+00000866  w    F .text	00000002 TIM2_IRQHandler
+20000800 g       .bss	00000000 _eusrstack
+0000009c g     F .text	0000000a .hidden __riscv_save_2
+00000866  w    F .text	00000002 SW_Handler
+0000025c g     F .text	00000020 Read_MFRC522
+00000866  w    F .text	00000002 TIM1_BRK_IRQHandler
+20000000 g       .data	00000000 _edata
+0000027c g     F .text	0000001c SetBitMask
+00000934 g       .dlalign	00000000 _data_lma
+000001a8 g     F .text	00000040 SPI_init
+00000496 g     F .text	00000048 MFRC522_Anticoll
+20000081 g     O .bss	00000001 rx_head
+000005ca g     F .text	00000016 printB
+00000866  w    F .text	00000002 DMA1_Channel2_IRQHandler
+000000b0 g     F .text	00000048 UART_init
+20000080 g     O .bss	00000001 rx_count
+00000866  w    F .text	00000002 FLASH_IRQHandler
+0000009c g     F .text	0000000a .hidden __riscv_save_0
+00000004 g     O .init	00000098 vectors
+00000110 g     F .text	0000007e USART1_IRQHandler
+00000866  w    F .text	00000002 I2C1_ER_IRQHandler
+000000a6 g     F .text	0000000a .hidden __riscv_restore_1
+00000224 g     F .text	00000008 RC522_SPI_Transfer
+0000034e g     F .text	00000118 MFRC522_ToCard
+
+
+
+Disassembly of section .init:
+
+00000000 <jump_reset>:
+   0:	0a70006f          	j	8a6 <reset_handler>
+
+00000004 <vectors>:
+   4:	00000000 00000866 00000866 00000000     ....f...f.......
+	...
+  30:	00000578 00000000 00000866 00000000     x.......f.......
+  40:	00000866 00000866 00000866 00000866     f...f...f...f...
+  50:	00000866 00000866 00000866 00000866     f...f...f...f...
+  60:	00000866 00000866 00000866 00000866     f...f...f...f...
+  70:	00000866 00000866 00000866 00000866     f...f...f...f...
+  80:	00000110 00000866 00000866 00000866     ....f...f...f...
+  90:	00000866 00000866 00000866              f...f...f...
+
+Disassembly of section .text:
+
+0000009c <__riscv_save_0>:
+  9c:	1151                	addi	sp,sp,-12
+  9e:	c026                	sw	s1,0(sp)
+  a0:	c222                	sw	s0,4(sp)
+  a2:	c406                	sw	ra,8(sp)
+  a4:	8282                	jr	t0
+
+000000a6 <__riscv_restore_0>:
+  a6:	4482                	lw	s1,0(sp)
+  a8:	4412                	lw	s0,4(sp)
+  aa:	40a2                	lw	ra,8(sp)
+  ac:	0131                	addi	sp,sp,12
+  ae:	8082                	ret
+
+000000b0 <UART_init>:
+  b0:	400216b7          	lui	a3,0x40021
+  b4:	4e9c                	lw	a5,24(a3)
+  b6:	6711                	lui	a4,0x4
+  b8:	02170713          	addi	a4,a4,33 # 4021 <_data_lma+0x36ed>
+  bc:	8fd9                	or	a5,a5,a4
+  be:	ce9c                	sw	a5,24(a3)
+  c0:	40011737          	lui	a4,0x40011
+  c4:	40072783          	lw	a5,1024(a4) # 40011400 <__global_pointer$+0x20010c00>
+  c8:	f01006b7          	lui	a3,0xf0100
+  cc:	16fd                	addi	a3,a3,-1
+  ce:	8ff5                	and	a5,a5,a3
+  d0:	089006b7          	lui	a3,0x8900
+  d4:	8fd5                	or	a5,a5,a3
+  d6:	40f72023          	sw	a5,1024(a4)
+  da:	04000793          	li	a5,64
+  de:	40f72823          	sw	a5,1040(a4)
+  e2:	400147b7          	lui	a5,0x40014
+  e6:	03400713          	li	a4,52
+  ea:	80e79423          	sh	a4,-2040(a5) # 40013808 <__global_pointer$+0x20013008>
+  ee:	6709                	lui	a4,0x2
+  f0:	0731                	addi	a4,a4,12
+  f2:	80e79623          	sh	a4,-2036(a5)
+  f6:	8082                	ret
+
+000000f8 <UART_write>:
+  f8:	40014737          	lui	a4,0x40014
+  fc:	80075783          	lhu	a5,-2048(a4) # 40013800 <__global_pointer$+0x20013000>
+ 100:	0807f793          	andi	a5,a5,128
+ 104:	dfe5                	beqz	a5,fc <UART_write+0x4>
+ 106:	0542                	slli	a0,a0,0x10
+ 108:	8141                	srli	a0,a0,0x10
+ 10a:	80a71223          	sh	a0,-2044(a4)
+ 10e:	8082                	ret
+
+00000110 <USART1_IRQHandler>:
+ 110:	1131                	addi	sp,sp,-20
+ 112:	c03e                	sw	a5,0(sp)
+ 114:	400147b7          	lui	a5,0x40014
+ 118:	c23a                	sw	a4,4(sp)
+ 11a:	80078713          	addi	a4,a5,-2048 # 40013800 <__global_pointer$+0x20013000>
+ 11e:	8007d783          	lhu	a5,-2048(a5)
+ 122:	c82e                	sw	a1,16(sp)
+ 124:	c632                	sw	a2,12(sp)
+ 126:	c436                	sw	a3,8(sp)
+ 128:	0207f793          	andi	a5,a5,32
+ 12c:	cba9                	beqz	a5,17e <USART1_IRQHandler+0x6e>
+ 12e:	88118693          	addi	a3,gp,-1919 # 20000081 <rx_head>
+ 132:	235a                	lhu	a4,4(a4)
+ 134:	2294                	lbu	a3,0(a3)
+ 136:	88118793          	addi	a5,gp,-1919 # 20000081 <rx_head>
+ 13a:	0742                	slli	a4,a4,0x10
+ 13c:	0685                	addi	a3,a3,1
+ 13e:	07f6f613          	andi	a2,a3,127
+ 142:	8831c683          	lbu	a3,-1917(gp) # 20000083 <rx_tail>
+ 146:	8341                	srli	a4,a4,0x10
+ 148:	02d60b63          	beq	a2,a3,17e <USART1_IRQHandler+0x6e>
+ 14c:	238c                	lbu	a1,0(a5)
+ 14e:	200006b7          	lui	a3,0x20000
+ 152:	00068693          	mv	a3,a3
+ 156:	96ae                	add	a3,a3,a1
+ 158:	0ff77713          	andi	a4,a4,255
+ 15c:	a298                	sb	a4,0(a3)
+ 15e:	46b5                	li	a3,13
+ 160:	00d71763          	bne	a4,a3,16e <USART1_IRQHandler+0x5e>
+ 164:	2398                	lbu	a4,0(a5)
+ 166:	0ff77713          	andi	a4,a4,255
+ 16a:	88e18123          	sb	a4,-1918(gp) # 20000082 <rx_line_idx>
+ 16e:	a390                	sb	a2,0(a5)
+ 170:	88018713          	addi	a4,gp,-1920 # 20000080 <rx_count>
+ 174:	231c                	lbu	a5,0(a4)
+ 176:	0785                	addi	a5,a5,1
+ 178:	0ff7f793          	andi	a5,a5,255
+ 17c:	a31c                	sb	a5,0(a4)
+ 17e:	45c2                	lw	a1,16(sp)
+ 180:	4632                	lw	a2,12(sp)
+ 182:	46a2                	lw	a3,8(sp)
+ 184:	4712                	lw	a4,4(sp)
+ 186:	4782                	lw	a5,0(sp)
+ 188:	0151                	addi	sp,sp,20
+ 18a:	30200073          	mret
+
+0000018e <usart1_init_rx_interrupt>:
+ 18e:	6709                	lui	a4,0x2
+ 190:	400147b7          	lui	a5,0x40014
+ 194:	02470713          	addi	a4,a4,36 # 2024 <_data_lma+0x16f0>
+ 198:	80e79623          	sh	a4,-2036(a5) # 4001380c <__global_pointer$+0x2001300c>
+ 19c:	e000e7b7          	lui	a5,0xe000e
+ 1a0:	4705                	li	a4,1
+ 1a2:	10e7a223          	sw	a4,260(a5) # e000e104 <__global_pointer$+0xc000d904>
+ 1a6:	8082                	ret
+
+000001a8 <SPI_init>:
+ 1a8:	400117b7          	lui	a5,0x40011
+ 1ac:	4398                	lw	a4,0(a5)
+ 1ae:	76fd                	lui	a3,0xfffff
+ 1b0:	0ff68693          	addi	a3,a3,255 # fffff0ff <__global_pointer$+0xdfffe8ff>
+ 1b4:	8f75                	and	a4,a4,a3
+ 1b6:	10076713          	ori	a4,a4,256
+ 1ba:	c398                	sw	a4,0(a5)
+ 1bc:	4398                	lw	a4,0(a5)
+ 1be:	f10006b7          	lui	a3,0xf1000
+ 1c2:	16fd                	addi	a3,a3,-1
+ 1c4:	8f75                	and	a4,a4,a3
+ 1c6:	010006b7          	lui	a3,0x1000
+ 1ca:	8f55                	or	a4,a4,a3
+ 1cc:	c398                	sw	a4,0(a5)
+ 1ce:	4398                	lw	a4,0(a5)
+ 1d0:	800006b7          	lui	a3,0x80000
+ 1d4:	0712                	slli	a4,a4,0x4
+ 1d6:	8311                	srli	a4,a4,0x4
+ 1d8:	8f55                	or	a4,a4,a3
+ 1da:	c398                	sw	a4,0(a5)
+ 1dc:	08000713          	li	a4,128
+ 1e0:	cb98                	sw	a4,16(a5)
+ 1e2:	4711                	li	a4,4
+ 1e4:	cbd8                	sw	a4,20(a5)
+ 1e6:	8082                	ret
+
+000001e8 <SPI_transfer>:
+ 1e8:	47a1                	li	a5,8
+ 1ea:	40011737          	lui	a4,0x40011
+ 1ee:	04000593          	li	a1,64
+ 1f2:	4611                	li	a2,4
+ 1f4:	01851693          	slli	a3,a0,0x18
+ 1f8:	86e1                	srai	a3,a3,0x18
+ 1fa:	0206d363          	bgez	a3,220 <SPI_transfer+0x38>
+ 1fe:	cb0c                	sw	a1,16(a4)
+ 200:	cb10                	sw	a2,16(a4)
+ 202:	4714                	lw	a3,8(a4)
+ 204:	0506                	slli	a0,a0,0x1
+ 206:	0ff57513          	andi	a0,a0,255
+ 20a:	0806f693          	andi	a3,a3,128
+ 20e:	c299                	beqz	a3,214 <SPI_transfer+0x2c>
+ 210:	00156513          	ori	a0,a0,1
+ 214:	17fd                	addi	a5,a5,-1
+ 216:	cb50                	sw	a2,20(a4)
+ 218:	0ff7f793          	andi	a5,a5,255
+ 21c:	ffe1                	bnez	a5,1f4 <SPI_transfer+0xc>
+ 21e:	8082                	ret
+ 220:	cb4c                	sw	a1,20(a4)
+ 222:	bff9                	j	200 <SPI_transfer+0x18>
+
+00000224 <RC522_SPI_Transfer>:
+ 224:	e79ff2ef          	jal	t0,9c <__riscv_save_0>
+ 228:	37c1                	jal	1e8 <SPI_transfer>
+ 22a:	bdb5                	j	a6 <__riscv_restore_0>
+
+0000022c <Write_MFRC522>:
+ 22c:	e71ff2ef          	jal	t0,9c <__riscv_save_0>
+ 230:	40011437          	lui	s0,0x40011
+ 234:	401c                	lw	a5,0(s0)
+ 236:	1171                	addi	sp,sp,-4
+ 238:	c02e                	sw	a1,0(sp)
+ 23a:	f0f7f793          	andi	a5,a5,-241
+ 23e:	0107e793          	ori	a5,a5,16
+ 242:	c01c                	sw	a5,0(s0)
+ 244:	4489                	li	s1,2
+ 246:	0506                	slli	a0,a0,0x1
+ 248:	c844                	sw	s1,20(s0)
+ 24a:	07e57513          	andi	a0,a0,126
+ 24e:	3fd9                	jal	224 <RC522_SPI_Transfer>
+ 250:	4582                	lw	a1,0(sp)
+ 252:	852e                	mv	a0,a1
+ 254:	3fc1                	jal	224 <RC522_SPI_Transfer>
+ 256:	c804                	sw	s1,16(s0)
+ 258:	0111                	addi	sp,sp,4
+ 25a:	b5b1                	j	a6 <__riscv_restore_0>
+
+0000025c <Read_MFRC522>:
+ 25c:	e41ff2ef          	jal	t0,9c <__riscv_save_0>
+ 260:	0506                	slli	a0,a0,0x1
+ 262:	40011437          	lui	s0,0x40011
+ 266:	4489                	li	s1,2
+ 268:	07e57513          	andi	a0,a0,126
+ 26c:	c844                	sw	s1,20(s0)
+ 26e:	08056513          	ori	a0,a0,128
+ 272:	3f4d                	jal	224 <RC522_SPI_Transfer>
+ 274:	4501                	li	a0,0
+ 276:	3f8d                	jal	1e8 <SPI_transfer>
+ 278:	c804                	sw	s1,16(s0)
+ 27a:	b535                	j	a6 <__riscv_restore_0>
+
+0000027c <SetBitMask>:
+ 27c:	e21ff2ef          	jal	t0,9c <__riscv_save_0>
+ 280:	1171                	addi	sp,sp,-4
+ 282:	842a                	mv	s0,a0
+ 284:	c02e                	sw	a1,0(sp)
+ 286:	3fd9                	jal	25c <Read_MFRC522>
+ 288:	4582                	lw	a1,0(sp)
+ 28a:	8dc9                	or	a1,a1,a0
+ 28c:	0ff5f593          	andi	a1,a1,255
+ 290:	8522                	mv	a0,s0
+ 292:	3f69                	jal	22c <Write_MFRC522>
+ 294:	0111                	addi	sp,sp,4
+ 296:	bd01                	j	a6 <__riscv_restore_0>
+
+00000298 <ClearBitMask>:
+ 298:	e05ff2ef          	jal	t0,9c <__riscv_save_0>
+ 29c:	1171                	addi	sp,sp,-4
+ 29e:	842a                	mv	s0,a0
+ 2a0:	c02e                	sw	a1,0(sp)
+ 2a2:	3f6d                	jal	25c <Read_MFRC522>
+ 2a4:	4582                	lw	a1,0(sp)
+ 2a6:	fff5c593          	not	a1,a1
+ 2aa:	8de9                	and	a1,a1,a0
+ 2ac:	0ff5f593          	andi	a1,a1,255
+ 2b0:	8522                	mv	a0,s0
+ 2b2:	3fad                	jal	22c <Write_MFRC522>
+ 2b4:	0111                	addi	sp,sp,4
+ 2b6:	bbc5                	j	a6 <__riscv_restore_0>
+
+000002b8 <AntennaOn>:
+ 2b8:	de5ff2ef          	jal	t0,9c <__riscv_save_0>
+ 2bc:	4551                	li	a0,20
+ 2be:	3f79                	jal	25c <Read_MFRC522>
+ 2c0:	458d                	li	a1,3
+ 2c2:	4551                	li	a0,20
+ 2c4:	3f65                	jal	27c <SetBitMask>
+ 2c6:	b3c5                	j	a6 <__riscv_restore_0>
+
+000002c8 <MFRC522_Reset>:
+ 2c8:	dd5ff2ef          	jal	t0,9c <__riscv_save_0>
+ 2cc:	45bd                	li	a1,15
+ 2ce:	4505                	li	a0,1
+ 2d0:	3fb1                	jal	22c <Write_MFRC522>
+ 2d2:	bbd1                	j	a6 <__riscv_restore_0>
+
+000002d4 <RC_MFRC522_Init>:
+ 2d4:	dc9ff2ef          	jal	t0,9c <__riscv_save_0>
+ 2d8:	400117b7          	lui	a5,0x40011
+ 2dc:	4398                	lw	a4,0(a5)
+ 2de:	fff106b7          	lui	a3,0xfff10
+ 2e2:	16fd                	addi	a3,a3,-1
+ 2e4:	8f75                	and	a4,a4,a3
+ 2e6:	66c1                	lui	a3,0x10
+ 2e8:	8f55                	or	a4,a4,a3
+ 2ea:	c398                	sw	a4,0(a5)
+ 2ec:	4398                	lw	a4,0(a5)
+ 2ee:	76c5                	lui	a3,0xffff1
+ 2f0:	16fd                	addi	a3,a3,-1
+ 2f2:	f0f77713          	andi	a4,a4,-241
+ 2f6:	01076713          	ori	a4,a4,16
+ 2fa:	c398                	sw	a4,0(a5)
+ 2fc:	4398                	lw	a4,0(a5)
+ 2fe:	8f75                	and	a4,a4,a3
+ 300:	6691                	lui	a3,0x4
+ 302:	8f55                	or	a4,a4,a3
+ 304:	c398                	sw	a4,0(a5)
+ 306:	4689                	li	a3,2
+ 308:	cbd4                	sw	a3,20(a5)
+ 30a:	4741                	li	a4,16
+ 30c:	cbd8                	sw	a4,20(a5)
+ 30e:	cb94                	sw	a3,16(a5)
+ 310:	cb98                	sw	a4,16(a5)
+ 312:	3d59                	jal	1a8 <SPI_init>
+ 314:	3f55                	jal	2c8 <MFRC522_Reset>
+ 316:	08d00593          	li	a1,141
+ 31a:	02a00513          	li	a0,42
+ 31e:	3739                	jal	22c <Write_MFRC522>
+ 320:	03e00593          	li	a1,62
+ 324:	02b00513          	li	a0,43
+ 328:	3711                	jal	22c <Write_MFRC522>
+ 32a:	45f9                	li	a1,30
+ 32c:	02d00513          	li	a0,45
+ 330:	3df5                	jal	22c <Write_MFRC522>
+ 332:	4581                	li	a1,0
+ 334:	02c00513          	li	a0,44
+ 338:	3dd5                	jal	22c <Write_MFRC522>
+ 33a:	04000593          	li	a1,64
+ 33e:	4555                	li	a0,21
+ 340:	35f5                	jal	22c <Write_MFRC522>
+ 342:	03d00593          	li	a1,61
+ 346:	4545                	li	a0,17
+ 348:	35d5                	jal	22c <Write_MFRC522>
+ 34a:	37bd                	jal	2b8 <AntennaOn>
+ 34c:	bba9                	j	a6 <__riscv_restore_0>
+
+0000034e <MFRC522_ToCard>:
+ 34e:	d4fff2ef          	jal	t0,9c <__riscv_save_0>
+ 352:	1121                	addi	sp,sp,-24
+ 354:	c22e                	sw	a1,4(sp)
+ 356:	c436                	sw	a3,8(sp)
+ 358:	c63a                	sw	a4,12(sp)
+ 35a:	47b1                	li	a5,12
+ 35c:	84aa                	mv	s1,a0
+ 35e:	0cf50d63          	beq	a0,a5,438 <MFRC522_ToCard+0xea>
+ 362:	47b9                	li	a5,14
+ 364:	0ef50063          	beq	a0,a5,444 <MFRC522_ToCard+0xf6>
+ 368:	c002                	sw	zero,0(sp)
+ 36a:	4401                	li	s0,0
+ 36c:	08046593          	ori	a1,s0,128
+ 370:	4509                	li	a0,2
+ 372:	c832                	sw	a2,16(sp)
+ 374:	3d65                	jal	22c <Write_MFRC522>
+ 376:	08000593          	li	a1,128
+ 37a:	4511                	li	a0,4
+ 37c:	3f31                	jal	298 <ClearBitMask>
+ 37e:	08000593          	li	a1,128
+ 382:	4529                	li	a0,10
+ 384:	3de5                	jal	27c <SetBitMask>
+ 386:	4581                	li	a1,0
+ 388:	4505                	li	a0,1
+ 38a:	354d                	jal	22c <Write_MFRC522>
+ 38c:	4642                	lw	a2,16(sp)
+ 38e:	4781                	li	a5,0
+ 390:	0ac7ce63          	blt	a5,a2,44c <MFRC522_ToCard+0xfe>
+ 394:	85a6                	mv	a1,s1
+ 396:	4505                	li	a0,1
+ 398:	3d51                	jal	22c <Write_MFRC522>
+ 39a:	47b1                	li	a5,12
+ 39c:	00f49663          	bne	s1,a5,3a8 <MFRC522_ToCard+0x5a>
+ 3a0:	08000593          	li	a1,128
+ 3a4:	4535                	li	a0,13
+ 3a6:	3dd9                	jal	27c <SetBitMask>
+ 3a8:	4782                	lw	a5,0(sp)
+ 3aa:	7d000713          	li	a4,2000
+ 3ae:	0017e793          	ori	a5,a5,1
+ 3b2:	4511                	li	a0,4
+ 3b4:	c23a                	sw	a4,4(sp)
+ 3b6:	c83e                	sw	a5,16(sp)
+ 3b8:	3555                	jal	25c <Read_MFRC522>
+ 3ba:	4712                	lw	a4,4(sp)
+ 3bc:	c02a                	sw	a0,0(sp)
+ 3be:	177d                	addi	a4,a4,-1
+ 3c0:	c709                	beqz	a4,3ca <MFRC522_ToCard+0x7c>
+ 3c2:	47c2                	lw	a5,16(sp)
+ 3c4:	00f576b3          	and	a3,a0,a5
+ 3c8:	d6ed                	beqz	a3,3b2 <MFRC522_ToCard+0x64>
+ 3ca:	08000593          	li	a1,128
+ 3ce:	4535                	li	a0,13
+ 3d0:	c23a                	sw	a4,4(sp)
+ 3d2:	35d9                	jal	298 <ClearBitMask>
+ 3d4:	4712                	lw	a4,4(sp)
+ 3d6:	c751                	beqz	a4,462 <MFRC522_ToCard+0x114>
+ 3d8:	4519                	li	a0,6
+ 3da:	3549                	jal	25c <Read_MFRC522>
+ 3dc:	896d                	andi	a0,a0,27
+ 3de:	e151                	bnez	a0,462 <MFRC522_ToCard+0x114>
+ 3e0:	4782                	lw	a5,0(sp)
+ 3e2:	8c7d                	and	s0,s0,a5
+ 3e4:	47b1                	li	a5,12
+ 3e6:	8805                	andi	s0,s0,1
+ 3e8:	04f49563          	bne	s1,a5,432 <MFRC522_ToCard+0xe4>
+ 3ec:	4529                	li	a0,10
+ 3ee:	35bd                	jal	25c <Read_MFRC522>
+ 3f0:	c02a                	sw	a0,0(sp)
+ 3f2:	4531                	li	a0,12
+ 3f4:	35a5                	jal	25c <Read_MFRC522>
+ 3f6:	4702                	lw	a4,0(sp)
+ 3f8:	891d                	andi	a0,a0,7
+ 3fa:	00371793          	slli	a5,a4,0x3
+ 3fe:	c509                	beqz	a0,408 <MFRC522_ToCard+0xba>
+ 400:	fff70793          	addi	a5,a4,-1 # 40010fff <__global_pointer$+0x200107ff>
+ 404:	078e                	slli	a5,a5,0x3
+ 406:	97aa                	add	a5,a5,a0
+ 408:	46b2                	lw	a3,12(sp)
+ 40a:	4485                	li	s1,1
+ 40c:	c29c                	sw	a5,0(a3)
+ 40e:	c719                	beqz	a4,41c <MFRC522_ToCard+0xce>
+ 410:	47c1                	li	a5,16
+ 412:	0ff77493          	andi	s1,a4,255
+ 416:	00e7f363          	bgeu	a5,a4,41c <MFRC522_ToCard+0xce>
+ 41a:	44c1                	li	s1,16
+ 41c:	4781                	li	a5,0
+ 41e:	4525                	li	a0,9
+ 420:	c03e                	sw	a5,0(sp)
+ 422:	3d2d                	jal	25c <Read_MFRC522>
+ 424:	4782                	lw	a5,0(sp)
+ 426:	4722                	lw	a4,8(sp)
+ 428:	973e                	add	a4,a4,a5
+ 42a:	a308                	sb	a0,0(a4)
+ 42c:	0785                	addi	a5,a5,1
+ 42e:	fe97c8e3          	blt	a5,s1,41e <MFRC522_ToCard+0xd0>
+ 432:	8522                	mv	a0,s0
+ 434:	0161                	addi	sp,sp,24
+ 436:	b985                	j	a6 <__riscv_restore_0>
+ 438:	03000793          	li	a5,48
+ 43c:	c03e                	sw	a5,0(sp)
+ 43e:	07700413          	li	s0,119
+ 442:	b72d                	j	36c <MFRC522_ToCard+0x1e>
+ 444:	47c1                	li	a5,16
+ 446:	c03e                	sw	a5,0(sp)
+ 448:	4449                	li	s0,18
+ 44a:	b70d                	j	36c <MFRC522_ToCard+0x1e>
+ 44c:	4712                	lw	a4,4(sp)
+ 44e:	4525                	li	a0,9
+ 450:	ca32                	sw	a2,20(sp)
+ 452:	973e                	add	a4,a4,a5
+ 454:	230c                	lbu	a1,0(a4)
+ 456:	c83e                	sw	a5,16(sp)
+ 458:	3bd1                	jal	22c <Write_MFRC522>
+ 45a:	47c2                	lw	a5,16(sp)
+ 45c:	4652                	lw	a2,20(sp)
+ 45e:	0785                	addi	a5,a5,1
+ 460:	bf05                	j	390 <MFRC522_ToCard+0x42>
+ 462:	4409                	li	s0,2
+ 464:	b7f9                	j	432 <MFRC522_ToCard+0xe4>
+
+00000466 <MFRC522_Request>:
+ 466:	c37ff2ef          	jal	t0,9c <__riscv_save_0>
+ 46a:	1161                	addi	sp,sp,-8
+ 46c:	842a                	mv	s0,a0
+ 46e:	c02e                	sw	a1,0(sp)
+ 470:	4535                	li	a0,13
+ 472:	459d                	li	a1,7
+ 474:	3b65                	jal	22c <Write_MFRC522>
+ 476:	4682                	lw	a3,0(sp)
+ 478:	0058                	addi	a4,sp,4
+ 47a:	4605                	li	a2,1
+ 47c:	a280                	sb	s0,0(a3)
+ 47e:	85b6                	mv	a1,a3
+ 480:	4531                	li	a0,12
+ 482:	35f1                	jal	34e <MFRC522_ToCard>
+ 484:	e519                	bnez	a0,492 <MFRC522_Request+0x2c>
+ 486:	4712                	lw	a4,4(sp)
+ 488:	47c1                	li	a5,16
+ 48a:	00f71463          	bne	a4,a5,492 <MFRC522_Request+0x2c>
+ 48e:	0121                	addi	sp,sp,8
+ 490:	b919                	j	a6 <__riscv_restore_0>
+ 492:	4509                	li	a0,2
+ 494:	bfed                	j	48e <MFRC522_Request+0x28>
+
+00000496 <MFRC522_Anticoll>:
+ 496:	c07ff2ef          	jal	t0,9c <__riscv_save_0>
+ 49a:	842a                	mv	s0,a0
+ 49c:	1171                	addi	sp,sp,-4
+ 49e:	4581                	li	a1,0
+ 4a0:	4535                	li	a0,13
+ 4a2:	3369                	jal	22c <Write_MFRC522>
+ 4a4:	f9300793          	li	a5,-109
+ 4a8:	a01c                	sb	a5,0(s0)
+ 4aa:	02000793          	li	a5,32
+ 4ae:	b01c                	sb	a5,1(s0)
+ 4b0:	870a                	mv	a4,sp
+ 4b2:	86a2                	mv	a3,s0
+ 4b4:	4609                	li	a2,2
+ 4b6:	85a2                	mv	a1,s0
+ 4b8:	4531                	li	a0,12
+ 4ba:	3d51                	jal	34e <MFRC522_ToCard>
+ 4bc:	ed19                	bnez	a0,4da <MFRC522_Anticoll+0x44>
+ 4be:	4701                	li	a4,0
+ 4c0:	4781                	li	a5,0
+ 4c2:	4691                	li	a3,4
+ 4c4:	00f40633          	add	a2,s0,a5
+ 4c8:	2210                	lbu	a2,0(a2)
+ 4ca:	0785                	addi	a5,a5,1
+ 4cc:	8f31                	xor	a4,a4,a2
+ 4ce:	fed79be3          	bne	a5,a3,4c4 <MFRC522_Anticoll+0x2e>
+ 4d2:	205c                	lbu	a5,4(s0)
+ 4d4:	00e78363          	beq	a5,a4,4da <MFRC522_Anticoll+0x44>
+ 4d8:	4509                	li	a0,2
+ 4da:	0111                	addi	sp,sp,4
+ 4dc:	b6e9                	j	a6 <__riscv_restore_0>
+
+000004de <CalulateCRC>:
+ 4de:	bbfff2ef          	jal	t0,9c <__riscv_save_0>
+ 4e2:	1171                	addi	sp,sp,-4
+ 4e4:	842a                	mv	s0,a0
+ 4e6:	c02e                	sw	a1,0(sp)
+ 4e8:	4515                	li	a0,5
+ 4ea:	4591                	li	a1,4
+ 4ec:	84b2                	mv	s1,a2
+ 4ee:	336d                	jal	298 <ClearBitMask>
+ 4f0:	08000593          	li	a1,128
+ 4f4:	4529                	li	a0,10
+ 4f6:	3359                	jal	27c <SetBitMask>
+ 4f8:	4782                	lw	a5,0(sp)
+ 4fa:	97a2                	add	a5,a5,s0
+ 4fc:	02f41963          	bne	s0,a5,52e <CalulateCRC+0x50>
+ 500:	458d                	li	a1,3
+ 502:	4505                	li	a0,1
+ 504:	3325                	jal	22c <Write_MFRC522>
+ 506:	0ff00413          	li	s0,255
+ 50a:	147d                	addi	s0,s0,-1
+ 50c:	4515                	li	a0,5
+ 50e:	0ff47413          	andi	s0,s0,255
+ 512:	33a9                	jal	25c <Read_MFRC522>
+ 514:	c019                	beqz	s0,51a <CalulateCRC+0x3c>
+ 516:	8911                	andi	a0,a0,4
+ 518:	d96d                	beqz	a0,50a <CalulateCRC+0x2c>
+ 51a:	02200513          	li	a0,34
+ 51e:	3b3d                	jal	25c <Read_MFRC522>
+ 520:	a088                	sb	a0,0(s1)
+ 522:	02100513          	li	a0,33
+ 526:	3b1d                	jal	25c <Read_MFRC522>
+ 528:	b088                	sb	a0,1(s1)
+ 52a:	0111                	addi	sp,sp,4
+ 52c:	bead                	j	a6 <__riscv_restore_0>
+ 52e:	200c                	lbu	a1,0(s0)
+ 530:	4525                	li	a0,9
+ 532:	c03e                	sw	a5,0(sp)
+ 534:	39e5                	jal	22c <Write_MFRC522>
+ 536:	0405                	addi	s0,s0,1
+ 538:	4782                	lw	a5,0(sp)
+ 53a:	b7c9                	j	4fc <CalulateCRC+0x1e>
+
+0000053c <MFRC522_Read>:
+ 53c:	b61ff2ef          	jal	t0,9c <__riscv_save_0>
+ 540:	86ae                	mv	a3,a1
+ 542:	03000793          	li	a5,48
+ 546:	1161                	addi	sp,sp,-8
+ 548:	b188                	sb	a0,1(a1)
+ 54a:	00258613          	addi	a2,a1,2
+ 54e:	8536                	mv	a0,a3
+ 550:	a19c                	sb	a5,0(a1)
+ 552:	4589                	li	a1,2
+ 554:	c036                	sw	a3,0(sp)
+ 556:	3761                	jal	4de <CalulateCRC>
+ 558:	4682                	lw	a3,0(sp)
+ 55a:	0058                	addi	a4,sp,4
+ 55c:	4611                	li	a2,4
+ 55e:	85b6                	mv	a1,a3
+ 560:	4531                	li	a0,12
+ 562:	33f5                	jal	34e <MFRC522_ToCard>
+ 564:	e901                	bnez	a0,574 <MFRC522_Read+0x38>
+ 566:	4712                	lw	a4,4(sp)
+ 568:	09000793          	li	a5,144
+ 56c:	00f71463          	bne	a4,a5,574 <MFRC522_Read+0x38>
+ 570:	0121                	addi	sp,sp,8
+ 572:	be15                	j	a6 <__riscv_restore_0>
+ 574:	4509                	li	a0,2
+ 576:	bfed                	j	570 <MFRC522_Read+0x34>
+
+00000578 <SysTick_Handler>:
+ 578:	1151                	addi	sp,sp,-12
+ 57a:	c03e                	sw	a5,0(sp)
+ 57c:	88418793          	addi	a5,gp,-1916 # 20000084 <MIL_millis>
+ 580:	c23a                	sw	a4,4(sp)
+ 582:	4398                	lw	a4,0(a5)
+ 584:	c436                	sw	a3,8(sp)
+ 586:	6685                	lui	a3,0x1
+ 588:	0705                	addi	a4,a4,1
+ 58a:	c398                	sw	a4,0(a5)
+ 58c:	e000f7b7          	lui	a5,0xe000f
+ 590:	4b98                	lw	a4,16(a5)
+ 592:	77068693          	addi	a3,a3,1904 # 1770 <_data_lma+0xe3c>
+ 596:	9736                	add	a4,a4,a3
+ 598:	cb98                	sw	a4,16(a5)
+ 59a:	0007a223          	sw	zero,4(a5) # e000f004 <__global_pointer$+0xc000e804>
+ 59e:	46a2                	lw	a3,8(sp)
+ 5a0:	4712                	lw	a4,4(sp)
+ 5a2:	4782                	lw	a5,0(sp)
+ 5a4:	0131                	addi	sp,sp,12
+ 5a6:	30200073          	mret
+
+000005aa <printN>:
+ 5aa:	af3ff2ef          	jal	t0,9c <__riscv_save_0>
+ 5ae:	4725                	li	a4,9
+ 5b0:	87aa                	mv	a5,a0
+ 5b2:	00b76963          	bltu	a4,a1,5c4 <printN+0x1a>
+ 5b6:	03058593          	addi	a1,a1,48
+ 5ba:	01859513          	slli	a0,a1,0x18
+ 5be:	8561                	srai	a0,a0,0x18
+ 5c0:	9782                	jalr	a5
+ 5c2:	b4d5                	j	a6 <__riscv_restore_0>
+ 5c4:	03758593          	addi	a1,a1,55
+ 5c8:	bfcd                	j	5ba <printN+0x10>
+
+000005ca <printB>:
+ 5ca:	ad3ff2ef          	jal	t0,9c <__riscv_save_0>
+ 5ce:	842e                	mv	s0,a1
+ 5d0:	8191                	srli	a1,a1,0x4
+ 5d2:	84aa                	mv	s1,a0
+ 5d4:	3fd9                	jal	5aa <printN>
+ 5d6:	00f47593          	andi	a1,s0,15
+ 5da:	8526                	mv	a0,s1
+ 5dc:	37f9                	jal	5aa <printN>
+ 5de:	b4e1                	j	a6 <__riscv_restore_0>
+
+000005e0 <AWU_Init_Xsec>:
+ 5e0:	400217b7          	lui	a5,0x40021
+ 5e4:	4fd8                	lw	a4,28(a5)
+ 5e6:	100006b7          	lui	a3,0x10000
+ 5ea:	8f55                	or	a4,a4,a3
+ 5ec:	cfd8                	sw	a4,28(a5)
+ 5ee:	53d8                	lw	a4,36(a5)
+ 5f0:	00176713          	ori	a4,a4,1
+ 5f4:	d3d8                	sw	a4,36(a5)
+ 5f6:	40021737          	lui	a4,0x40021
+ 5fa:	535c                	lw	a5,36(a4)
+ 5fc:	8b89                	andi	a5,a5,2
+ 5fe:	dff5                	beqz	a5,5fa <AWU_Init_Xsec+0x1a>
+ 600:	400107b7          	lui	a5,0x40010
+ 604:	4047a683          	lw	a3,1028(a5) # 40010404 <__global_pointer$+0x2000fc04>
+ 608:	2006e693          	ori	a3,a3,512
+ 60c:	40d7a223          	sw	a3,1028(a5)
+ 610:	40c7a683          	lw	a3,1036(a5)
+ 614:	2006e693          	ori	a3,a3,512
+ 618:	40d7a623          	sw	a3,1036(a5)
+ 61c:	400077b7          	lui	a5,0x40007
+ 620:	4b98                	lw	a4,16(a5)
+ 622:	8f49                	or	a4,a4,a0
+ 624:	cb98                	sw	a4,16(a5)
+ 626:	47d8                	lw	a4,12(a5)
+ 628:	fc077713          	andi	a4,a4,-64
+ 62c:	c7d8                	sw	a4,12(a5)
+ 62e:	47d8                	lw	a4,12(a5)
+ 630:	03f76713          	ori	a4,a4,63
+ 634:	c7d8                	sw	a4,12(a5)
+ 636:	4798                	lw	a4,8(a5)
+ 638:	00276713          	ori	a4,a4,2
+ 63c:	c798                	sw	a4,8(a5)
+ 63e:	4398                	lw	a4,0(a5)
+ 640:	00276713          	ori	a4,a4,2
+ 644:	c398                	sw	a4,0(a5)
+ 646:	e000f737          	lui	a4,0xe000f
+ 64a:	d1072783          	lw	a5,-752(a4) # e000ed10 <__global_pointer$+0xc000e510>
+ 64e:	0047e793          	ori	a5,a5,4
+ 652:	d0f72823          	sw	a5,-752(a4)
+ 656:	8082                	ret
+
+00000658 <UART_writeString>:
+ 658:	a45ff2ef          	jal	t0,9c <__riscv_save_0>
+ 65c:	842a                	mv	s0,a0
+ 65e:	00040503          	lb	a0,0(s0) # 40011000 <__global_pointer$+0x20010800>
+ 662:	e111                	bnez	a0,666 <UART_writeString+0xe>
+ 664:	b489                	j	a6 <__riscv_restore_0>
+ 666:	0405                	addi	s0,s0,1
+ 668:	3c41                	jal	f8 <UART_write>
+ 66a:	bfd5                	j	65e <UART_writeString+0x6>
+
+0000066c <ESP_pin_init>:
+ 66c:	40011737          	lui	a4,0x40011
+ 670:	40072783          	lw	a5,1024(a4) # 40011400 <__global_pointer$+0x20010c00>
+ 674:	400006b7          	lui	a3,0x40000
+ 678:	0792                	slli	a5,a5,0x4
+ 67a:	8391                	srli	a5,a5,0x4
+ 67c:	8fd5                	or	a5,a5,a3
+ 67e:	40f72023          	sw	a5,1024(a4)
+ 682:	40072783          	lw	a5,1024(a4)
+ 686:	fff106b7          	lui	a3,0xfff10
+ 68a:	16fd                	addi	a3,a3,-1
+ 68c:	8ff5                	and	a5,a5,a3
+ 68e:	000406b7          	lui	a3,0x40
+ 692:	8fd5                	or	a5,a5,a3
+ 694:	40f72023          	sw	a5,1024(a4)
+ 698:	8082                	ret
+
+0000069a <RFID_pin_init>:
+ 69a:	400117b7          	lui	a5,0x40011
+ 69e:	4398                	lw	a4,0(a5)
+ 6a0:	400006b7          	lui	a3,0x40000
+ 6a4:	0712                	slli	a4,a4,0x4
+ 6a6:	8311                	srli	a4,a4,0x4
+ 6a8:	8f55                	or	a4,a4,a3
+ 6aa:	c398                	sw	a4,0(a5)
+ 6ac:	4398                	lw	a4,0(a5)
+ 6ae:	f10006b7          	lui	a3,0xf1000
+ 6b2:	16fd                	addi	a3,a3,-1
+ 6b4:	8f75                	and	a4,a4,a3
+ 6b6:	010006b7          	lui	a3,0x1000
+ 6ba:	8f55                	or	a4,a4,a3
+ 6bc:	c398                	sw	a4,0(a5)
+ 6be:	4398                	lw	a4,0(a5)
+ 6c0:	76c5                	lui	a3,0xffff1
+ 6c2:	16fd                	addi	a3,a3,-1
+ 6c4:	8f75                	and	a4,a4,a3
+ 6c6:	6691                	lui	a3,0x4
+ 6c8:	8f55                	or	a4,a4,a3
+ 6ca:	c398                	sw	a4,0(a5)
+ 6cc:	4398                	lw	a4,0(a5)
+ 6ce:	fff106b7          	lui	a3,0xfff10
+ 6d2:	16fd                	addi	a3,a3,-1
+ 6d4:	f0f77713          	andi	a4,a4,-241
+ 6d8:	01076713          	ori	a4,a4,16
+ 6dc:	c398                	sw	a4,0(a5)
+ 6de:	4398                	lw	a4,0(a5)
+ 6e0:	8f75                	and	a4,a4,a3
+ 6e2:	66c1                	lui	a3,0x10
+ 6e4:	8f55                	or	a4,a4,a3
+ 6e6:	c398                	sw	a4,0(a5)
+ 6e8:	4398                	lw	a4,0(a5)
+ 6ea:	76fd                	lui	a3,0xfffff
+ 6ec:	0ff68693          	addi	a3,a3,255 # fffff0ff <__global_pointer$+0xdfffe8ff>
+ 6f0:	8f75                	and	a4,a4,a3
+ 6f2:	10076713          	ori	a4,a4,256
+ 6f6:	c398                	sw	a4,0(a5)
+ 6f8:	4711                	li	a4,4
+ 6fa:	80e7aa23          	sw	a4,-2028(a5) # 40010814 <__global_pointer$+0x20010014>
+ 6fe:	8082                	ret
+
+00000700 <compare_sNum>:
+ 700:	832a                	mv	t1,a0
+ 702:	4781                	li	a5,0
+ 704:	4505                	li	a0,1
+ 706:	00c7c363          	blt	a5,a2,70c <compare_sNum+0xc>
+ 70a:	8082                	ret
+ 70c:	00f306b3          	add	a3,t1,a5
+ 710:	00f58733          	add	a4,a1,a5
+ 714:	00068683          	lb	a3,0(a3)
+ 718:	00070703          	lb	a4,0(a4)
+ 71c:	00e68363          	beq	a3,a4,722 <compare_sNum+0x22>
+ 720:	4501                	li	a0,0
+ 722:	0785                	addi	a5,a5,1
+ 724:	b7cd                	j	706 <compare_sNum+0x6>
+
+00000726 <main>:
+ 726:	977ff2ef          	jal	t0,9c <__riscv_save_0>
+ 72a:	00049437          	lui	s0,0x49
+ 72e:	fd810113          	addi	sp,sp,-40
+ 732:	3e040413          	addi	s0,s0,992 # 493e0 <_data_lma+0x48aac>
+ 736:	22b9                	jal	884 <CLK_init_HSI>
+ 738:	40021737          	lui	a4,0x40021
+ 73c:	431c                	lw	a5,0(a4)
+ 73e:	0017e793          	ori	a5,a5,1
+ 742:	c31c                	sw	a5,0(a4)
+ 744:	3725                	jal	66c <ESP_pin_init>
+ 746:	96bff0ef          	jal	ra,b0 <UART_init>
+ 74a:	3491                	jal	18e <usart1_init_rx_interrupt>
+ 74c:	400147b7          	lui	a5,0x40014
+ 750:	80c7d703          	lhu	a4,-2036(a5) # 4001380c <__global_pointer$+0x2001300c>
+ 754:	6689                	lui	a3,0x2
+ 756:	8f55                	or	a4,a4,a3
+ 758:	80e79623          	sh	a4,-2036(a5)
+ 75c:	80c7d703          	lhu	a4,-2036(a5)
+ 760:	00876713          	ori	a4,a4,8
+ 764:	80e79623          	sh	a4,-2036(a5)
+ 768:	80c7d703          	lhu	a4,-2036(a5)
+ 76c:	00476713          	ori	a4,a4,4
+ 770:	80e79623          	sh	a4,-2036(a5)
+ 774:	03400713          	li	a4,52
+ 778:	80e79423          	sh	a4,-2040(a5)
+ 77c:	3435                	jal	1a8 <SPI_init>
+ 77e:	3f31                	jal	69a <RFID_pin_init>
+ 780:	3e91                	jal	2d4 <RC_MFRC522_Init>
+ 782:	00710593          	addi	a1,sp,7
+ 786:	03700513          	li	a0,55
+ 78a:	000103a3          	sb	zero,7(sp)
+ 78e:	337d                	jal	53c <MFRC522_Read>
+ 790:	3691                	jal	2d4 <RC_MFRC522_Init>
+ 792:	400117b7          	lui	a5,0x40011
+ 796:	4711                	li	a4,4
+ 798:	80e7a823          	sw	a4,-2032(a5) # 40010810 <__global_pointer$+0x20010010>
+ 79c:	8522                	mv	a0,s0
+ 79e:	28cd                	jal	890 <DLY_ticks>
+ 7a0:	4781                	li	a5,0
+ 7a2:	4741                	li	a4,16
+ 7a4:	0834                	addi	a3,sp,24
+ 7a6:	96be                	add	a3,a3,a5
+ 7a8:	00068023          	sb	zero,0(a3) # 2000 <_data_lma+0x16cc>
+ 7ac:	0785                	addi	a5,a5,1
+ 7ae:	fee79be3          	bne	a5,a4,7a4 <main+0x7e>
+ 7b2:	082c                	addi	a1,sp,24
+ 7b4:	02600513          	li	a0,38
+ 7b8:	317d                	jal	466 <MFRC522_Request>
+ 7ba:	84aa                	mv	s1,a0
+ 7bc:	0828                	addi	a0,sp,24
+ 7be:	39e1                	jal	496 <MFRC522_Anticoll>
+ 7c0:	8d45                	or	a0,a0,s1
+ 7c2:	0ff57513          	andi	a0,a0,255
+ 7c6:	e931                	bnez	a0,81a <main+0xf4>
+ 7c8:	47e2                	lw	a5,24(sp)
+ 7ca:	4615                	li	a2,5
+ 7cc:	080c                	addi	a1,sp,16
+ 7ce:	c43e                	sw	a5,8(sp)
+ 7d0:	01c14783          	lbu	a5,28(sp)
+ 7d4:	0028                	addi	a0,sp,8
+ 7d6:	865c                	sb	a5,12(sp)
+ 7d8:	3725                	jal	700 <compare_sNum>
+ 7da:	e121                	bnez	a0,81a <main+0xf4>
+ 7dc:	6485                	lui	s1,0x1
+ 7de:	92048513          	addi	a0,s1,-1760 # 920 <c_json_rfiduid>
+ 7e2:	3d9d                	jal	658 <UART_writeString>
+ 7e4:	4781                	li	a5,0
+ 7e6:	000006b7          	lui	a3,0x0
+ 7ea:	0038                	addi	a4,sp,8
+ 7ec:	973e                	add	a4,a4,a5
+ 7ee:	230c                	lbu	a1,0(a4)
+ 7f0:	0f868513          	addi	a0,a3,248 # f8 <UART_write>
+ 7f4:	c03e                	sw	a5,0(sp)
+ 7f6:	3bd1                	jal	5ca <printB>
+ 7f8:	4782                	lw	a5,0(sp)
+ 7fa:	4715                	li	a4,5
+ 7fc:	000006b7          	lui	a3,0x0
+ 800:	0785                	addi	a5,a5,1
+ 802:	fee794e3          	bne	a5,a4,7ea <main+0xc4>
+ 806:	92048493          	addi	s1,s1,-1760
+ 80a:	01048513          	addi	a0,s1,16
+ 80e:	35a9                	jal	658 <UART_writeString>
+ 810:	005b9537          	lui	a0,0x5b9
+ 814:	d8050513          	addi	a0,a0,-640 # 5b8d80 <_data_lma+0x5b844c>
+ 818:	28a5                	jal	890 <DLY_ticks>
+ 81a:	47a2                	lw	a5,8(sp)
+ 81c:	4711                	li	a4,4
+ 81e:	8522                	mv	a0,s0
+ 820:	c83e                	sw	a5,16(sp)
+ 822:	861c                	lbu	a5,12(sp)
+ 824:	00f10a23          	sb	a5,20(sp)
+ 828:	400117b7          	lui	a5,0x40011
+ 82c:	80e7aa23          	sw	a4,-2028(a5) # 40010814 <__global_pointer$+0x20010014>
+ 830:	2085                	jal	890 <DLY_ticks>
+ 832:	4515                	li	a0,5
+ 834:	3375                	jal	5e0 <AWU_Init_Xsec>
+ 836:	e000f7b7          	lui	a5,0xe000f
+ 83a:	d107a683          	lw	a3,-752(a5) # e000ed10 <__global_pointer$+0xc000e510>
+ 83e:	d107a703          	lw	a4,-752(a5)
+ 842:	0206f693          	andi	a3,a3,32
+ 846:	02876713          	ori	a4,a4,40
+ 84a:	d0e7a823          	sw	a4,-752(a5)
+ 84e:	d107a703          	lw	a4,-752(a5)
+ 852:	fdf77713          	andi	a4,a4,-33
+ 856:	8f55                	or	a4,a4,a3
+ 858:	d0e7a823          	sw	a4,-752(a5)
+ 85c:	10500073          	wfi
+ 860:	10500073          	wfi
+ 864:	bdc9                	j	736 <main+0x10>
+
+00000866 <default_handler>:
+ 866:	a001                	j	866 <default_handler>
+
+00000868 <SYS_init>:
+ 868:	400217b7          	lui	a5,0x40021
+ 86c:	03000713          	li	a4,48
+ 870:	c3d8                	sw	a4,4(a5)
+ 872:	4695                	li	a3,5
+ 874:	e000f737          	lui	a4,0xe000f
+ 878:	c314                	sw	a3,0(a4)
+ 87a:	4f98                	lw	a4,24(a5)
+ 87c:	03476713          	ori	a4,a4,52
+ 880:	cf98                	sw	a4,24(a5)
+ 882:	8082                	ret
+
+00000884 <CLK_init_HSI>:
+ 884:	400217b7          	lui	a5,0x40021
+ 888:	03000713          	li	a4,48
+ 88c:	c3d8                	sw	a4,4(a5)
+ 88e:	8082                	ret
+
+00000890 <DLY_ticks>:
+ 890:	e000f7b7          	lui	a5,0xe000f
+ 894:	479c                	lw	a5,8(a5)
+ 896:	e000f737          	lui	a4,0xe000f
+ 89a:	953e                	add	a0,a0,a5
+ 89c:	471c                	lw	a5,8(a4)
+ 89e:	8f89                	sub	a5,a5,a0
+ 8a0:	fe07cee3          	bltz	a5,89c <DLY_ticks+0xc>
+ 8a4:	8082                	ret
+
+000008a6 <reset_handler>:
+ 8a6:	000007b7          	lui	a5,0x0
+ 8aa:	72678793          	addi	a5,a5,1830 # 726 <main>
+ 8ae:	20000197          	auipc	gp,0x20000
+ 8b2:	f5218193          	addi	gp,gp,-174 # 20000800 <__global_pointer$>
+ 8b6:	00018113          	mv	sp,gp
+ 8ba:	08800513          	li	a0,136
+ 8be:	30051073          	csrw	mstatus,a0
+ 8c2:	458d                	li	a1,3
+ 8c4:	80459073          	csrw	0x804,a1
+ 8c8:	fffff517          	auipc	a0,0xfffff
+ 8cc:	73850513          	addi	a0,a0,1848 # 0 <jump_reset>
+ 8d0:	8d4d                	or	a0,a0,a1
+ 8d2:	30551073          	csrw	mtvec,a0
+ 8d6:	34179073          	csrw	mepc,a5
+ 8da:	200007b7          	lui	a5,0x20000
+ 8de:	6705                	lui	a4,0x1
+ 8e0:	200006b7          	lui	a3,0x20000
+ 8e4:	00078793          	mv	a5,a5
+ 8e8:	93470713          	addi	a4,a4,-1740 # 934 <_data_lma>
+ 8ec:	00068693          	mv	a3,a3
+ 8f0:	00d7ed63          	bltu	a5,a3,90a <reset_handler+0x64>
+ 8f4:	200007b7          	lui	a5,0x20000
+ 8f8:	00078793          	mv	a5,a5
+ 8fc:	88818713          	addi	a4,gp,-1912 # 20000088 <_ebss>
+ 900:	00e7ec63          	bltu	a5,a4,918 <reset_handler+0x72>
+ 904:	3795                	jal	868 <SYS_init>
+ 906:	30200073          	mret
+ 90a:	0711                	addi	a4,a4,4
+ 90c:	ffc72603          	lw	a2,-4(a4)
+ 910:	0791                	addi	a5,a5,4
+ 912:	fec7ae23          	sw	a2,-4(a5) # 1ffffffc <_data_lma+0x1ffff6c8>
+ 916:	bfe9                	j	8f0 <reset_handler+0x4a>
+ 918:	0791                	addi	a5,a5,4
+ 91a:	fe07ae23          	sw	zero,-4(a5)
+ 91e:	b7cd                	j	900 <reset_handler+0x5a>
+
+00000920 <c_json_rfiduid>:
+ 920:	227b 6672 6469 755f 6469 3a22 0022 0000     {"rfid_uid":"...
+
+00000930 <c_json_end>:
+ 930:	7d22 0000                                   "}..

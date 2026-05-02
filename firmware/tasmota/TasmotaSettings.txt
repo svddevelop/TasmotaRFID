@@ -1,0 +1,17 @@
+TelePeriod 300
+
+Rule1 0
+
+#Rule1 "ON tele-%prefix%#STATE DO Var1 (%value%*3.3/1023)*(430/100) Scale1 %var1%,250,420,0,100 Backlog Publish battery/voltage %var1%; Publish battery/percent %scale1% ENDON"
+
+Rule1 "ON tele-%prefix%#STATE DO Scale1 %vcc%,2.9,3.4,0,100 Backlog Publish battery/voltage %vcc%; Publish battery/percent %scale1% ENDON"
+
+
+Rule1 1
+
+RFID_260304-2-Config_tasmota_D85E99_7833_15.2.0.6
+установил TelePeriod 30.
+
+
+-------
+
